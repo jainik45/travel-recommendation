@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Travel Explorer — Home</title>
+<link rel="stylesheet" href="style.css">
+<meta name="description" content="Discover beaches, temples, and country-based travel recommendations.">
+</head>
+<body>
+<header class="navbar">
+  <a class="brand" href="index.html">Travel Explorer</a>
+  <nav>
+    <a class="active" href="index.html">Home</a>
+    <a href="about.html">About Us</a>
+    <a href="contact.html">Contact Us</a>
+  </nav>
+</header>
+
+<main class="container">
+  <section class="hero card">
+    <div class="hero-text">
+      <span class="pill">Plan memorable trips</span>
+      <h1>Find your next destination</h1>
+      <p class="muted">Discover the ideal place to visit based on your preferences. Browse curated beaches, spiritual temples, and explore top places by country.</p>
+    </div>
+    <div class="hero-media">
+      <img src="https://images.unsplash.com/photo-1526779259212-939e64788e3c?q=80&w=1200&auto=format&fit=crop" alt="Tropical coast">
+    </div>
+  </section>
+
+  <section class="card section">
+    <h2>Country Recommender</h2>
+    <p class="muted">Choose a country to see two suggestions with images.</p>
+    <div class="grid-2">
+      <div>
+        <label for="country">Country</label>
+        <select id="country">
+          <option value="india" selected>India</option>
+          <option value="japan">Japan</option>
+          <option value="italy">Italy</option>
+        </select>
+      </div>
+      <div class="align-end">
+        <button id="recommendBtn">Get Recommendations</button>
+      </div>
+    </div>
+    <div id="countryResults" class="grid-2 section"></div>
+  </section>
+
+  <section class="grid">
+    <article class="card">
+      <h2>Beach Recommendations</h2>
+      <p class="muted">Powdery sand, turquoise waters, and golden sunsets.</p>
+      <div class="grid-2">
+        <img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?q=80&w=1200&auto=format&fit=crop" alt="Beach palm">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1200&auto=format&fit=crop" alt="Ocean waves">
+      </div>
+    </article>
+    <article class="card">
+      <h2>Temple Recommendations</h2>
+      <p class="muted">Ancient architecture, intricate carvings, serene courtyards.</p>
+      <div class="grid-2">
+        <img src="https://images.unsplash.com/photo-1545569341-9eb8b30979d0?q=80&w=1200&auto=format&fit=crop" alt="Temple at dusk">
+        <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?q=80&w=1200&auto=format&fit=crop" alt="Temple architecture">
+      </div>
+    </article>
+    <article class="card">
+      <h2>Why Travel Explorer?</h2>
+      <ul class="muted">
+        <li>Personalized suggestions</li>
+        <li>Seamless navigation</li>
+        <li>Engaging visuals and descriptions</li>
+      </ul>
+    </article>
+  </section>
+</main>
+
+<footer class="footer">© 2025 Travel Explorer</footer>
+<script src="script.js"></script>
+</body>
+</html>
